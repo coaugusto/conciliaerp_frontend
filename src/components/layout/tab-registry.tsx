@@ -26,6 +26,7 @@ export const TAB_REGISTRY: TabRouteEntry[] = [
   { pattern: /^\/commercial$/, screen: "POR-01", paramNames: [], Component: dynamic(() => import("@/app/(dashboard)/commercial/page"), { ssr: false, loading }), title: () => navLabel("/commercial") },
   { pattern: /^\/bi$/, screen: "BI-01", paramNames: [], Component: dynamic(() => import("@/app/(dashboard)/bi/page"), { ssr: false, loading }), title: () => navLabel("/bi") },
   { pattern: /^\/reforma-tributaria$/, screen: "RTC-01", paramNames: [], Component: dynamic(() => import("@/app/(dashboard)/reforma-tributaria/page"), { ssr: false, loading }), title: () => navLabel("/reforma-tributaria") },
+  { pattern: /^\/validador-sped$/, screen: "SPED-01", paramNames: [], Component: dynamic(() => import("@/app/(dashboard)/validador-sped/page"), { ssr: false, loading }), title: () => navLabel("/validador-sped") },
   { pattern: /^\/marketplace$/, screen: "CAT-01", paramNames: [], Component: dynamic(() => import("@/app/(dashboard)/marketplace/page"), { ssr: false, loading }), title: () => navLabel("/marketplace") },
   { pattern: /^\/marketplace\/categories$/, screen: "CAT-02", paramNames: [], Component: dynamic(() => import("@/app/(dashboard)/marketplace/categories/page"), { ssr: false, loading }), title: () => "Categorias do catálogo mestre" },
   { pattern: /^\/marketplace\/products\/([^/]+)$/, screen: "CAT-03", paramNames: ["id"], Component: dynamic(() => import("@/app/(dashboard)/marketplace/products/[id]/page"), { ssr: false, loading }), title: (p) => `Produto ${decodeURIComponent(p.id)}` },

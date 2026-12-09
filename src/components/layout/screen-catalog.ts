@@ -13,6 +13,7 @@ export const SCREENS = {
   "POR-01": { name: "Portal do Cliente", tables: ["Tenant", "Subscription", "CommercialPlan", "PublicApiKey", "ConnectorClient"] },
   "BI-01": { name: "BI Financeiro", tables: ["FinTitle", "FinTitleOperation", "BiView"] },
   "RTC-01": { name: "Reforma Tributária", tables: ["RtcItemProfile", "RtcAnalysisRun", "RtcClassification"] },
+  "SPED-01": { name: "Validador SPED", tables: ["SpedValidationRun", "SpedValidationResult", "SpedAdjustmentRule", "ConnectorSyncJob"] },
   "CAT-01": { name: "Catálogo mestre", tables: ["GlobalCatalogProduct"] },
   "CAT-02": { name: "Categorias do catálogo mestre", tables: ["GlobalCatalogCategory"] },
   "CAT-03": { name: "Produto do catálogo mestre", tables: ["GlobalCatalogProduct", "GlobalCatalogTaxation"] },
